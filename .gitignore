@@ -1,0 +1,19 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
+.ipynb_checkpoints/
+
+.env
+settings.json
+
+# Chroma / uploads
+data/chroma_db/
+data/uploads/
+chatbot/vector_db/chroma_db/
+chroma_db/

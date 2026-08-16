@@ -1,0 +1,8 @@
+langgraph==1.2.11
+langchain-openai==1.4.3
+python-dotenv==1.2.2
+pydantic==2.10.6
+langgraph-checkpoint-sqlite==3.1.1
+langchain-tavily==0.2.18
+requests>=2.32.0
+langchain-chroma==1.1.0
